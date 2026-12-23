@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://githubusercontent.com" alt="LedgerClean Banner" width="100%" />
+</p>
+
 LedgerClean — Human-in-the-Loop AI Data Cleaning Workbench
 ![LedgerClean Banner](./1798063601896.jpg)
 
