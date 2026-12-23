@@ -1,4 +1,5 @@
 LedgerClean — Human-in-the-Loop AI Data Cleaning Workbench
+![LedgerClean Banner](./1798063601896.jpg)
 
 Eliminating the 80% Data Preparation Bottleneck with Statistical Rigor, Domain Reasoning, and Full Analyst Governance.
 🚀 Live Interactive Demo: https://ledger-clean-core.vercel.app
