@@ -1,8 +1,12 @@
-![LedgerClean Banner](1798063601896.jpg)
+<div align="center">
 
+# LedgerClean
 
-LedgerClean — Human-in-the-Loop AI Data Cleaning Workbench
-![LedgerClean Banner](./1798063601896.jpg)
+**Human-in-the-Loop AI Data Cleaning Workbench**
+
+<img src="assets/ledgerclean-banner.jpg" alt="LedgerClean — Human-in-the-Loop Data Cleaning Agent" width="100%">
+
+</div>
 
 Eliminating the 80% Data Preparation Bottleneck with Statistical Rigor, Domain Reasoning, and Full Analyst Governance.
 🚀 Live Interactive Demo: https://ledger-clean-core.vercel.app
