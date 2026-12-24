@@ -9,7 +9,7 @@
 </div>
 
 Eliminating the 80% Data Preparation Bottleneck with Statistical Rigor, Domain Reasoning, and Full Analyst Governance.
-🚀 Live Interactive Demo: https://ledger-clean-core.vercel.app
+🚀 Live Interactive Demo: https://ledgerclean-v1-core.vercel.app
 🔒 Architecture: 100% Client-Side Privacy (Bring Your Own Key) · Zero External Data Storage
 
 1. Executive Summary & Business Impact
